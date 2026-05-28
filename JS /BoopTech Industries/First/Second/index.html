@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BoopTech Bill Splitter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-4"
+  >
+    <div
+      class="bg-slate-900 border border-slate-800 p-6 rounded-2xl w-full max-w-md space-y-6 shadow-xl"
+    >
+      <h1 class="text-xl font-bold tracking-tight text-emerald-400">
+        BoopTech Bill Splitter
+      </h1>
+
+      <div class="space-y-4">
+        <div>
+          <label class="text-xs text-slate-400 font-medium block mb-1"
+            >Total Bill ($)</label
+          >
+          <input
+            type="number"
+            id="bill-amount"
+            value="0"
+            class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 text-slate-100"
+          />
+        </div>
+
+        <div>
+          <label class="text-xs text-slate-400 font-medium block mb-1"
+            >Number of People</label
+          >
+          <input
+            type="number"
+            id="people-count"
+            value="1"
+            class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 text-slate-100"
+          />
+        </div>
+
+        <div
+          class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex justify-between items-center"
+        >
+          <span class="text-sm text-slate-300">Add Flat $5 Tip?</span>
+          <select name="" class="text-sm" id="tipSelect">
+            <option value="">Tip?</option>
+            <option value="$5tip" id="tipYes" class="">Added $5 Tip</option>
+            <option value="noTip" id="tipNo">No Tip Added</option>
+          </select>
+        </div>
+      </div>
+
+      <div
+        class="bg-emerald-950/20 border border-emerald-900/50 rounded-xl p-4 text-center"
+      >
+        <span
+          class="text-xs text-emerald-400 block font-medium uppercase tracking-wider"
+          >Each Person Owes</span
+        >
+        <span
+          id="total-display"
+          class="text-4xl font-extrabold text-emerald-300"
+          >$0.00</span
+        >
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
