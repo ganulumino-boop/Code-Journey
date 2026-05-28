@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BoopTech Revenue Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-4"
+  >
+    <div
+      class="bg-slate-900 border border-slate-800 p-6 rounded-2xl w-full max-w-md space-y-4"
+    >
+      <h1 class="text-xl font-bold text-amber-500">
+        📈 Revenue Milestone Tracker
+      </h1>
+      <p class="text-xs text-slate-400">
+        Target Goal: <span class="font-bold text-white">$10,000</span>
+      </p>
+
+      <div
+        class="w-full bg-slate-800 h-6 rounded-full overflow-hidden border border-slate-700"
+      >
+        <div
+          id="progress-bar"
+          class="bg-blue-600 h-full transition-all duration-500"
+          style="width: 0%"
+        ></div>
+      </div>
+
+      <p class="text-sm">
+        Current Total:
+        <span id="total-display" class="font-mono text-amber-400 font-bold"
+          >$0</span
+        >
+      </p>
+
+      <div class="flex space-x-2">
+        <input
+          type="number"
+          id="revenue-amount"
+          placeholder="Enter deal amount"
+          class="flex-1 bg-slate-950 border border-slate-700 rounded-xl px-4 py-2 text-sm focus:outline-none focus:border-amber-500"
+        />
+        <button
+          id="revenue-btn"
+          class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2 rounded-xl text-sm transition-colors"
+        >
+          Add Revenue
+        </button>
+      </div>
+
+      <button
+        id="clear-revenue-btn"
+        class="w-full bg-red-600 hover:bg-red-700 text-black font-bold px-4 py-2 rounded-xl text-sm transition-colors"
+      >
+        Clear Revenue
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
