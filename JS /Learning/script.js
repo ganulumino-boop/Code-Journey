@@ -494,3 +494,24 @@ function printMovieSummary({ title, rating }) {
   console.log(`${title} is rated ${rating}/10`);
 }
 printMovieSummary(movie);
+
+// inputEmail = document.querySelector("#input-email")
+// resetButton = document.querySelector("#reset-button")
+
+// resetButton.addEvenListener("click", () => {
+//   inputEmail.textContent = ""
+// })
+
+// input, addBtn, display
+
+let displayTodos = document.getElementById("display");
+let input = document.getElementById("input");
+let addBtn = document.getElementById("addBtn");
+
+todos = [];
+
+addBtn.addEventListener("click", () => {
+  let todoTask = input.textContent;
+
+  displayTodos.innerHTML = <li> ${todoTask} </li>;
+});

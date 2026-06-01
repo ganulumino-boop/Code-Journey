@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Expense Logistics - Sign In</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div
+      class="flex h-[500px] w-96 flex-col space-y-4 rounded-3xl border-2 border-black bg-white p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]"
+    >
+      <div class="flex justify-center mb-[5px]">
+        <img src="spending.png" alt="" class="h-10 w-10" />
+      </div>
+      <h1
+        class="text-center text-[28px] font-bold text-black font-mono tracking-wide mb-1.5"
+      >
+        Expense Logistics
+      </h1>
+
+      <p
+        class="text-center text-[15.9px] text-black font-mono mt-[1px] font-medium mb-4"
+      >
+        The Best Expense Tracker!
+      </p>
+
+      <label for="username" class="mt-0.5 mb-1 text-[12px] font-bold uppercase"
+        >Username:</label
+      >
+      <input
+        id="user"
+        name="username"
+        type="text"
+        class="mt-0 rounded-[7px] border-[2px] px-[7px] pt-[5px] pb-[5px]"
+        placeholder="e.g. user07"
+      />
+
+      <label for="password" class="mb-1 text-[12px] font-bold uppercase"
+        >Password:</label
+      >
+      <input
+        id="pass"
+        type="password"
+        class="rounded-[7px] border-[2px] px-[7px] pt-[5px] pb-[5px]"
+        placeholder="••••••••••••"
+      />
+
+      <div class="flex gap-4 mt-3.5">
+        <button
+          class="w-[150px] rounded-[7px] border-[2px] bg-emerald-500 p-1 text-[16px] font-bold shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] font-mono active:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-[0.5px] active:translate-y-[0.5px]"
+        >
+          Sign In
+        </button>
+        <button
+          id="clear-btn"
+          class="w-[150px] rounded-[7px] border-[2px] bg-rose-500 p-1 text-[16px] font-bold shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] font-mono active:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-[0.5px] active:translate-y-[0.5px]"
+        >
+          Clear Inputs
+        </button>
+      </div>
+
+      <p class="text-center mb-2 text-[13.9px] text-slate-500 font-mono mt-2">
+        Don't Have an Account? Sign up!
+      </p>
+
+      <a href="../Sign Up Page/signup.html">
+        <button
+          class="mb-3 w-[316px] rounded-[7px] border-[2px] bg-blue-500 p-1.5 text-[16px] font-bold shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] font-mono active:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-[0.5px] active:translate-y-[0.5px]"
+        >
+          Sign Up
+        </button>
+      </a>
+    </div>
+
+    <div class="fixed bottom-0 w-full bg-slate-200">
+      <footer class="text-center py-4 font-mono text-[14px] text-slate-600">
+        © 2026 Gyansh's Custom Design Lab. All rights reserved.
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
